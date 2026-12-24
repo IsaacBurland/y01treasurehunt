@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        
+        <style>
+            .hide {display: none;}
+            .pov {position: fixed; left: 50%;
+                    transform: translateX(-50%); z-index: 0;}
+            .pov1 {position: fixed; opacity: 0;}
+            .pov2 {position: fixed; padding-left: 12vw; opacity: 0;}
+            .pov3 {position: fixed; opacity: 1; padding-left: 12vw; }
+            p {font-family: ByteBounce; font-size: 10vh; color: red;}
+            a {color: yellow; text-decoration: none;}
+            a:hover {color: purple;}
+            @font-face {
+                font-family: bytebounce;
+                src: url(ByteBounce.ttf);}
+
+        </style>
+
+    </head>
+
+    <body>
+        
+<div style="overflow: none;">
+
+    
+    
+        <img class="pov" style="height: 100vh;" src="Game1.jpeg" alt="">
+        
+        
+        <p style="z-index: 100; width: 10vw;" class="pov3">YO1 TREASURE HUNT
+            <br><br>
+            <a id="pov1" href="play.html">PLAY</a></p>
+
+
+
+            
+        
+        </div>
+
+        <script>
+            window.onload = function () {
+            setTimeout(appeardiv,500);
+            setTimeout(appeardiv2,1000);
+            setTimeout(appeardiv3,1500);
+            setTimeout(appeardiv4,2000);
+            setTimeout(appeardiv5,2500);
+            setTimeout(appeardiv6,3000);}
+
+            function appeardiv() {
+            document.getElementById('pov1').style.opacity= "0";
+        }
+        
+        function appeardiv2() {
+            document.getElementById('pov1').style.opacity= "1";
+        }
+
+        function appeardiv3() {
+            document.getElementById('pov1').style.opacity= "0";
+        }
+        
+        function appeardiv4() {
+            document.getElementById('pov1').style.opacity= "1";
+        }
+
+        function appeardiv5() {
+            document.getElementById('pov1').style.opacity= "0";
+        }
+
+        function appeardiv6() {
+            document.getElementById('pov1').style.opacity= "1";
+        }
+
+        </script>
+    </body>
+</html>
